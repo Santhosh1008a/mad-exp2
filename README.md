@@ -8,7 +8,7 @@ To understand and implement the various lifecycle methods of an Android Activity
 - **Register Number:** 25MCAR0133
 
 ## Introduction
-The Android Activity Lifecycle is a set of states an activity can be in, from when it is first created until it is destroyed. As an activity transitions between these states, the Android system calls specific callback methods. Understanding these methods is crucial for managing resources, saving state, and providing a seamless user experience.
+The Android Activity Lifecycle is a set of states an activity can be in, from when it is first created until it is destroyed. As an activity transitions between these states, the Android system calls lifecycle callback methods where you can run code to manage resources and UI state.
 
 ## Lifecycle Methods Implemented
 
@@ -20,7 +20,7 @@ The Android Activity Lifecycle is a set of states an activity can be in, from wh
 | `onPause()` | Called when the system is about to start resuming a previous activity. This is typically used to commit unsaved changes to persistent data, stop animations and other things that may be consuming CPU. |
 | `onStop()` | Called when the activity is no longer visible to the user, because another activity has been resumed and is covering this one. |
 | `onRestart()` | Called after your activity has been stopped, prior to it being started again. |
-| `onDestroy()` | The final call you receive before your activity is destroyed. This can happen either because the activity is finishing, or because the system is temporarily destroying this instance of the activity to save space. |
+| `onDestroy()` | The final call you receive before your activity is destroyed. This can happen either because the activity is finishing, or because the system is temporarily destroying this instance to save space. |
 
 ## Implementation Details
 In this experiment, each lifecycle method in `MainActivity.kt` has been overridden to include:
@@ -35,6 +35,18 @@ In this experiment, each lifecycle method in `MainActivity.kt` has been overridd
     - **Press Home:** Observe `onPause` -> `onStop`.
     - **Return to App:** Observe `onRestart` -> `onStart` -> `onResume`.
     - **Press Back:** Observe `onPause` -> `onStop` -> `onDestroy`.
+
+## Screenshots
+
+### Screenshot 1
+![Screenshot 1](./Screenshot%202026-08-08%20200119.png)
+
+*Description: Main activity launched showing lifecycle toast/log output.*
+
+### Screenshot 2
+![Screenshot 2](./Screenshot%202026-08-08%20200146.png)
+
+*Description: App after navigating or performing an action demonstrating another lifecycle transition.*
 
 ---
 *Developed as part of the Mobile Application Development (MAD) Lab.*
