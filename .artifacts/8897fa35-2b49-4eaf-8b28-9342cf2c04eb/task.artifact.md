@@ -1,0 +1,4 @@
+- [x] Create `README.md` for Experiment 2
+- [/] Update Git remote origin to `https://github.com/Santhosh1008a/mad-exp2`
+- [/] Commit and push changes to GitHub
+- [ ] Verify push status
